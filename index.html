@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101014">
+<title>Hades Arcade</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand"><span>HADES <em>ARCADE</em></span></div></header>
+<main class="content"><div class="section-head"><h2>Choose a game</h2></div><div class="grid">
+<article class="card" data-game="kart"><div class="art art-kart"><div class="kart-road"></div><div class="cap"></div><div class="mini-kart"></div></div><div class="card-body"><div class="card-title-row"><h3>Karton Kart</h3><span class="play-arrow">↗</span></div><p>Dodge kitchen clutter and grab bottle-cap boosts.</p></div></article>
+<article class="card" data-game="catch"><div class="art art-catch"><span class="fruit f1">🍊</span><span class="fruit f2">🍎</span><span class="fruit f3">🍌</span><div class="catch-basket"></div></div><div class="card-body"><div class="card-title-row"><h3>Basket ng Swerte</h3><span class="play-arrow">↗</span></div><p>Catch fruit. Avoid the bombs.</p></div></article>
+<article class="card" data-game="buko"><div class="art art-buko"><div class="brick-row"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="brick-row"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="brick-row"><i></i><i></i><i></i><i></i><i></i><i></i></div><span class="buko-ball">🥥</span><div class="buko-paddle"></div></div><div class="card-body"><div class="card-title-row"><h3>Bouncy Buko</h3><span class="play-arrow">↗</span></div><p>Keep the buko bouncing and break every crate.</p></div></article>
+<article class="card" data-game="magnet"><div class="art art-magnet"><span class="bolt b1">ϟ</span><span class="bolt b2">ϟ</span><span class="bolt b3">ϟ</span><div class="mag-robot"></div></div><div class="card-body"><div class="card-title-row"><h3>Magnet Mayhem</h3><span class="play-arrow">↗</span></div><p>Jump over junk and pull in bolts with your magnet.</p></div></article>
+</div></main>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="game-box"><div class="game-head"><div><span class="game-name" id="gameName">Game</span><span class="game-score" id="liveScore"></span></div><div class="game-actions"><button class="small-btn" id="restart">↻ &nbsp; RESTART</button><button class="small-btn" id="close">✕ &nbsp; GAMES</button></div></div><div class="play-area"><canvas id="canvas" width="900" height="600"></canvas><div class="game-overlay" id="gameOverlay"><div class="overlay-card"><h2 id="overlayTitle">Ready?</h2><p id="overlayText"></p><button class="main-btn" id="playBtn">LET'S PLAY</button><div class="help" id="helpText"></div></div></div></div><div class="game-foot"><span id="controlsText"></span><span><strong>ESC</strong> &nbsp; BACK TO GAMES</span></div></div></div>
+<script src="game.js" defer></script></body></html>
+
