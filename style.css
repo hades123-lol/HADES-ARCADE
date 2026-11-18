@@ -37,3 +37,22 @@ header{height:82px;padding:0 max(28px,calc((100vw - 1420px)/2));border-bottom-co
 .game-box{border-color:#484151;box-shadow:0 35px 100px #000b,0 0 80px #9a5bf21a}
 @media(max-width:950px){.content{padding:38px 25px 70px}.art{height:205px}}
 @media(max-width:560px){header{height:68px;padding:0 18px}.brand{font-size:23px}.content{padding:32px 17px 54px}.section-head{margin-bottom:18px}.section-head h2{font-size:29px}.grid{gap:14px}.art{height:155px}.card{border-radius:16px}.card-body{padding:13px}.card h3{font-size:15px}.card p{font-size:11px;line-height:1.45;min-height:34px}.play-arrow{width:29px;height:29px}.buko-ball{width:25px;height:25px}}
+.modal{padding:clamp(10px,3vh,28px)}
+.game-box{width:min(100%,1020px);max-height:calc(100dvh - 28px);overflow:auto;border-radius:19px}
+.game-head{padding:13px 17px;gap:14px;background:linear-gradient(90deg,#201e29,#17161d)}
+.game-name{font-size:16px}
+.game-score{display:inline-block;border:1px solid #d9f4773a;background:#d9f47712;border-radius:999px;padding:5px 9px;font-size:11px}
+.game-actions{gap:7px;flex-shrink:0}
+.small-btn{padding:9px 12px;border-radius:9px;color:#e8e5ed;background:#25232c;border-color:#3b3845;font-size:11px;transition:background .18s,border-color .18s}
+.small-btn:hover{background:#34303d;border-color:#6b6478}
+.game-overlay{background:linear-gradient(135deg,#111019dc,#11131ad9);backdrop-filter:blur(8px)}
+.overlay-card{width:min(100%,470px);padding:25px clamp(17px,4vw,36px) 24px;border:1px solid #ffffff20;border-radius:20px;background:linear-gradient(145deg,#211f2bea,#17161fea);box-shadow:0 18px 56px #0008,0 0 50px #b998ff12;display:flex;flex-direction:column;align-items:center}
+.overlay-card h2{font-size:clamp(32px,5vw,44px);letter-spacing:-.065em;margin:0 0 9px}
+.overlay-card p{max-width:390px;margin:0 auto 17px;color:#c6c2ce;font-size:14px;line-height:1.55}
+.control-guide{width:100%;padding:12px 15px;margin:0 0 17px;text-align:left;border:1px solid #ffffff14;border-radius:12px;background:#ffffff08}
+.guide-label{display:block;color:#a9a4b3;font:10px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+.help{margin-top:5px;color:#f1eef7;font:13px/1.5 'Space Grotesk',system-ui,sans-serif;letter-spacing:0}
+.main-btn{min-width:172px;min-height:47px;border-radius:11px;background:var(--lime);font-size:14px;box-shadow:0 6px 20px #d9f47725;transition:transform .16s,filter .16s}
+.main-btn:hover{transform:translateY(-2px);filter:brightness(1.07)}
+.game-foot{display:none}
+@media(max-width:560px){.modal{padding:9px}.game-box{max-height:calc(100dvh - 18px);border-radius:15px}.game-head{padding:9px 10px;gap:7px}.game-name{font-size:13px}.game-score{padding:4px 7px;font-size:10px;margin-left:6px}.game-actions{gap:5px}.small-btn{padding:8px 9px;font-size:10px}.overlay-card{width:min(100%,390px);padding:18px 15px 16px;border-radius:16px}.overlay-card h2{font-size:32px}.overlay-card p{font-size:13px;margin-bottom:12px}.control-guide{padding:10px 12px;margin-bottom:12px}.help{font-size:12px}.main-btn{width:100%;min-height:44px}}
