@@ -94,3 +94,5 @@ header{height:82px;padding:0 max(28px,calc((100vw - 1420px)/2));border-bottom-co
  .help{font-size:12px}
  .main-btn{min-height:46px;width:100%}
 }
+
+.game-lives{display:none;color:#d7f36a;font:700 16px 'DM Mono',monospace;letter-spacing:2px;white-space:nowrap}.game-lives.visible{display:inline-block}@media(max-width:700px){.game-lives{font-size:12px;letter-spacing:1px}}
