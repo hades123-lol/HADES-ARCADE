@@ -61,3 +61,36 @@ header{height:82px;padding:0 max(28px,calc((100vw - 1420px)/2));border-bottom-co
 @media(max-width:560px){.modal{padding:9px}.game-box{max-height:calc(100dvh - 18px);border-radius:15px}.game-head{padding:9px 10px;gap:7px}.game-name{font-size:13px}.game-score{padding:4px 7px;font-size:10px;margin-left:6px}.game-actions{gap:5px}.small-btn{padding:8px 9px;font-size:10px}.overlay-card{width:min(100%,390px);padding:18px 15px 16px;border-radius:16px}.overlay-card h2{font-size:32px}.overlay-card p{font-size:13px;margin-bottom:12px}.control-guide{padding:10px 12px;margin-bottom:12px}.help{font-size:12px}.main-btn{width:100%;min-height:44px}}
 
 .game-overlay:not(.show){display:none}
+.modal.open{padding:0;align-items:stretch;justify-content:stretch;background:#09090f}
+.game-box{position:relative;width:100vw;height:100dvh;max-height:100dvh;display:flex;flex-direction:column;border:0;border-radius:0;overflow:hidden;background:radial-gradient(ellipse at 50% 46%,#252036,#111117 70%)}
+.game-head{z-index:4;flex:0 0 64px;padding:0 24px;border-bottom:1px solid #ffffff17}
+.game-meta{display:flex;align-items:center;gap:11px;min-width:0}
+.game-name{font-size:17px;white-space:nowrap}
+.game-score{font-size:12px;font-weight:500}
+.game-actions .small-btn{font-family:'Space Grotesk',system-ui,sans-serif;font-size:12px;font-weight:600}
+.play-area{flex:1;min-height:0;width:100%;overflow:hidden;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 46%,#29253d55,transparent 62%),linear-gradient(180deg,#15141d,#0e0e14)}
+.play-area canvas{width:min(100%,1160px);height:auto;max-height:100%;aspect-ratio:3/2;object-fit:contain}
+.touch-controls{display:none}
+@media(max-width:700px){
+ .game-head{flex-basis:calc(58px + env(safe-area-inset-top));height:calc(58px + env(safe-area-inset-top));padding:env(safe-area-inset-top) 12px 0;gap:8px}
+ .game-meta{gap:7px}
+ .game-name{font-size:14px;max-width:112px;overflow:hidden;text-overflow:ellipsis}
+ .game-score{padding:4px 7px;font-size:10px;margin-left:0;white-space:nowrap}
+ .game-actions{gap:5px}
+ .game-actions .small-btn{padding:8px 9px;font-size:10px;white-space:nowrap}
+ .game-actions .small-btn span{display:inline}
+ .play-area canvas{width:auto;height:100%;max-width:none;max-height:100%;aspect-ratio:3/2}
+ .touch-controls{z-index:4;display:flex;justify-content:center;align-items:stretch;gap:10px;flex:0 0 auto;padding:12px 14px calc(13px + env(safe-area-inset-bottom));border-top:1px solid #ffffff16;background:linear-gradient(180deg,#1b1924,#121117)}
+ .touch-btn{flex:1;max-width:108px;min-width:58px;height:62px;border:1px solid #393544;border-radius:15px;background:linear-gradient(155deg,#292634,#1d1b24);box-shadow:0 5px 0 #0d0c12,0 10px 22px #0004;color:#f5f2fb;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;touch-action:none;user-select:none;-webkit-user-select:none}
+ .touch-btn span{font-size:22px;font-weight:700;line-height:1;color:var(--lime)}
+ .touch-btn small{font:9px 'DM Mono',monospace;letter-spacing:.08em;color:#aaa6b3}
+ .touch-btn.pressed{transform:translateY(3px);box-shadow:0 2px 0 #0d0c12;background:linear-gradient(155deg,#454052,#2a2734)}
+ .touch-btn:active{border-color:#888096}
+ .modal:has(.game-overlay.show) .touch-controls{opacity:.25;pointer-events:none}
+ .overlay-card{max-width:360px;padding:18px 16px 16px}
+ .overlay-card h2{font-size:32px}
+ .overlay-card p{font-size:13px;margin-bottom:11px}
+ .control-guide{padding:10px 12px;margin-bottom:11px}
+ .help{font-size:12px}
+ .main-btn{min-height:46px;width:100%}
+}
