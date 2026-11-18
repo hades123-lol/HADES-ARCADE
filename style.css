@@ -79,7 +79,7 @@ header{height:82px;padding:0 max(28px,calc((100vw - 1420px)/2));border-bottom-co
  .game-actions{gap:5px}
  .game-actions .small-btn{padding:8px 9px;font-size:10px;white-space:nowrap}
  .game-actions .small-btn span{display:inline}
- .play-area canvas{width:auto;height:100%;max-width:none;max-height:100%;aspect-ratio:3/2}
+ .play-area canvas{width:min(100%,calc((100dvh - 180px)*1.5));height:auto;max-width:100%;max-height:100%;aspect-ratio:3/2}
  .touch-controls{z-index:4;display:flex;justify-content:center;align-items:stretch;gap:10px;flex:0 0 auto;padding:12px 14px calc(13px + env(safe-area-inset-bottom));border-top:1px solid #ffffff16;background:linear-gradient(180deg,#1b1924,#121117)}
  .touch-btn{flex:1;max-width:108px;min-width:58px;height:62px;border:1px solid #393544;border-radius:15px;background:linear-gradient(155deg,#292634,#1d1b24);box-shadow:0 5px 0 #0d0c12,0 10px 22px #0004;color:#f5f2fb;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;touch-action:none;user-select:none;-webkit-user-select:none}
  .touch-btn span{font-size:22px;font-weight:700;line-height:1;color:var(--lime)}
